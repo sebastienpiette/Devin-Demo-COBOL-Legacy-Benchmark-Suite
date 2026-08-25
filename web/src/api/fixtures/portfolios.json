@@ -1,0 +1,46 @@
+[
+  {
+    "portfolioId": "PORT0001",
+    "accountNo": "100000001",
+    "clientName": "ANDERSON FAMILY TRUST",
+    "clientType": "TRUST",
+    "status": "ACTIVE",
+    "createDate": "20190114",
+    "lastMaintDate": "20240412",
+    "totalValue": 1284530.42,
+    "cashBalance": 24310.08
+  },
+  {
+    "portfolioId": "PORT0002",
+    "accountNo": "100000002",
+    "clientName": "MARGARET H OKONKWO",
+    "clientType": "INDIVIDUAL",
+    "status": "ACTIVE",
+    "createDate": "20210302",
+    "lastMaintDate": "20240409",
+    "totalValue": 318204.77,
+    "cashBalance": 5120.5
+  },
+  {
+    "portfolioId": "PORT0003",
+    "accountNo": "100000003",
+    "clientName": "NORTHWIND LOGISTICS INC",
+    "clientType": "CORPORATE",
+    "status": "SUSPENDED",
+    "createDate": "20170821",
+    "lastMaintDate": "20231130",
+    "totalValue": 7642119.03,
+    "cashBalance": -18400.25
+  },
+  {
+    "portfolioId": "PORT0004",
+    "accountNo": "100000004",
+    "clientName": "DAVID R LINDQVIST",
+    "clientType": "INDIVIDUAL",
+    "status": "CLOSED",
+    "createDate": "20150607",
+    "lastMaintDate": "20220118",
+    "totalValue": 0,
+    "cashBalance": 0
+  }
+]
